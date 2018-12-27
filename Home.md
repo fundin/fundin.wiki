@@ -1,5 +1,5 @@
 
-![Join FUNDIN Project](https://cdn.discordapp.com/attachments/517703338179952672/527399200011583516/nodeasy-banner.png)
+![Join FUNDIN Project](https://cdn.discordapp.com/attachments/517703338179952672/527797678080393226/git-banner.png)
 
 # Welcome to the FUNDIN Project wiki!
 

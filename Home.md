@@ -4,7 +4,7 @@
 # Welcome to the FUNDIN Project wiki!
 
 * [Masternode Linux Guide](https://www.youtube.com/watch?v=TPc0KLumCVA)
-* [Masternode AutoScript Guide](https://raw.githubusercontent.com/fundin/fundin/master/script/Fundin_Masternode_Autoscript.sh)
+* [Masternode AutoScript Guide](https://github.com/fundin/fundin/wiki/Masternode-AutoScript)
 
 <table>
 <thead>

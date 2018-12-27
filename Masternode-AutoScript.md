@@ -7,7 +7,7 @@ Create MN - Asks you if you want to create a Masternode -Provide Private Key - T
 * Ubuntu version 18.04 - This will check you are running required version of Ubuntu
 
 ## Getting started
-Choose a Ubuntu 18.04 VPS from a provider like [Digital Ocean](https://m.do.co/c/f0f2306694c9) or [Vultr VPS Server](https://www.vultr.com/?ref=7578531) with root access runing Ubuntu 16.04 x64 operation with the following minimum specs:
+Choose a Ubuntu 18.04 VPS from a provider like [Digital Ocean](https://m.do.co/c/f0f2306694c9) or [Vultr VPS Server](https://www.vultr.com/?ref=7578531) with root access runing Ubuntu 18.04 x64 operation with the following minimum specs:
 
 1GHZ CPU Core
 1GB of ram
@@ -49,7 +49,7 @@ Type: `masternode outputs`
 
 ### VPS Setup
 
-Step 1 Log into your VPS (we recommend using Putty)
+Step 1 Log into your VPS (we recommend using Putty for Windows & terminal for Linux & Mac)
 Copy and paste each of the three lines and hit `Return` after each one to load the script
 
 `wget https://raw.githubusercontent.com/fundin/fundin/master/script/Fundin_Masternode_Autoscript.sh chmod +x Fundin_Masternode_Autoscript.sh`
@@ -72,7 +72,7 @@ Copy the Transaction Id or Output and note the last digit which will either be 1
 * Alias- is the name you want to give i.e FDN-MN01 or MN01 etc
 * Address: You must put the port number separated by Colon after the ip address. For example: 144.202.85.171:7777
 * Privkey that you generated from Cold Wallet Part 1 with masternode genkey
-* TxHash: Enter the key from masternode outputs command above (no “” )
+* TxHash: Enter the key from masternode outputs command above (without “” )
 * Output Index: Enter either 1 or 0 Leave Reward Address and percent empty/blank (recommended) (unless you want to send MN rewards to another address)
 Now click on Update button and you should your entry like the below:
 

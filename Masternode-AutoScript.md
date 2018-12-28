@@ -67,7 +67,7 @@ Step 10 will ouput What you need to enter into the Masternode.Conf
 
 ### Cold Wallet (GUI- Windows etc) Setup Part 2
 
-set up your Masternode in the wallet this is the Transaction ID or TXHASH for the 10000 FDN you sent, if you have multiple MN that are unlocked you will see multiple entries here so make sure you get the correct ID
+Let you VPS wallet synchronize fully. Then set up your Masternode in the wallet this is the Transaction ID or TXHASH for the 10000 FDN you sent, if you have multiple MN that are unlocked you will see multiple entries here so make sure you get the correct ID
 
 Copy the Transaction Id or Output and note the last digit which will either be 1 or 0 Go to the masternode tab – MY MASTERNODES and click on Create
 

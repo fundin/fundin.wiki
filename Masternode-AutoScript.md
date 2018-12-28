@@ -52,9 +52,9 @@ Type: `masternode outputs`
 Step 1 Log into your VPS (we recommend using Putty for Windows & terminal for Linux & Mac)
 Copy and paste each of the three lines and hit `Return` after each one to load the script
 
-`wget https://raw.githubusercontent.com/fundin/fundin/master/script/Fundin_Masternode_Autoscript.sh'
+`wget https://raw.githubusercontent.com/fundin/fundin/master/script/Fundin_Masternode_Autoscript.sh`
  
-'chmod +x Fundin_Masternode_Autoscript.sh'`
+`chmod +x Fundin_Masternode_Autoscript.sh`
 
 `./Fundin_Masternode_Autoscript.sh`
 
